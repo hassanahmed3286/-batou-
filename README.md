@@ -26,3 +26,10 @@ Using Bypass Theme-Hook script for GTK, Vesktop, Steam, Spotify etc [LINK](https
 
 ### License
 MIT
+
+---
+
+## Credits
+
+This repository is a copy of [**HANCORE-linux/omarchy-batou-theme**](https://github.com/HANCORE-linux/omarchy-batou-theme), shared by [hassanahmed3286](https://github.com/hassanahmed3286) as part of the **VOIDLINE** portfolio.
+All original work © HANCORE, released under the MIT License — see `LICENSE`. The full original commit history is kept.
